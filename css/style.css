@@ -1,0 +1,30 @@
+.button1 {
+    border: 2px;
+    border-style: solid;
+    border-radius: 70px;
+    height: 40px;
+    width: 100px;
+    background-color: darkgrey;
+    margin-bottom: 20px;
+}
+
+.button2 {
+    height: 50px;
+    width: 50px;
+    color: white;
+    background-color: red;
+    border-radius: 50px;
+    border: 0px;
+    margin-bottom: 20px;
+    position: relative;
+    left: 25px;
+}
+
+.button3 {
+    height: 30px;
+    width: 100px;
+    background-color: blue;
+    color: white;
+    border: 0px;
+    box-shadow: 2px 4px 4px black;
+}
